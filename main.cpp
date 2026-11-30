@@ -9,5 +9,5 @@ int main() {
     cout<<"2. Calculate Commission "<<endl;
     cout<<"3. View Commission Report "<<endl;
     cout<<"4. Exit "<<endl;
-    retun 0;
+    return 0;
 }
